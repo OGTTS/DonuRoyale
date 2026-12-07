@@ -1,0 +1,14 @@
+{
+  "name": "donut-royale",
+  "version": "8.0.0",
+  "description": "Donut Royale — Official DonutSMP Originals, Live Crash, Support Desk & Cashier Bot Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}

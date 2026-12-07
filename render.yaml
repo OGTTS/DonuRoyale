@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: donutroyale
+    runtime: node
+    plan: free
+    buildCommand: echo "Zero-dependency build ready"
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PUBLIC_DOMAIN
+        value: donutroyale.com
+      - key: OWNER_IGN
+        value: Vynn_Noir

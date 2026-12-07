@@ -1,0 +1,13 @@
+# Automatic HTTPS Reverse Proxy for donutroyale.com (Caddy v2)
+# Usage on any Ubuntu/Debian VPS: sudo caddy run --config Caddyfile
+
+donutroyale.com, www.donutroyale.com {
+    encode gzip
+
+    @www host www.donutroyale.com
+    redir @www https://donutroyale.com{uri} permanent
+
+    reverse_proxy 127.0.0.1:8000 {
+        flush_interval -1
+    }
+}
